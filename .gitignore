@@ -4,3 +4,10 @@ Release/
 *.d
 hello
 checklist
+
+# Flight data - never commit, anywhere in this repository
+*.bin
+*.BIN
+*.tlog
+*.param
+*.params

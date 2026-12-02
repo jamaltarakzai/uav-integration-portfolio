@@ -1,0 +1,12 @@
+# ArduPilot flight data - never commit
+*.bin
+*.BIN
+*.log
+*.tlog
+*.param
+*.params
+
+# Local results - may contain real flight data
+output/
+*.csv
+*.png
