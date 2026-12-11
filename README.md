@@ -26,6 +26,7 @@ Every case shows **the problem, the evidence, the fix and the result**.
 | S-002 | First PX4 VTOL SITL flight: setup, preflight checks, arming | PX4, Gazebo, QGroundControl | done |
 | S-003 | VTOL back-transition test: effect of `VT_B_TRANS_DUR`, FW altitude loss | PX4, PlotJuggler, Python | done |
 | I-001 | Payload / camera pod integration: wiring, levels, control link | MAVLink, RS232/RS422, Ethernet | planned (Jan 2027) |
+| [I-002](integration/I-002-fixed-wing-vtol-avionics-characterization/README.md) | Fixed-wing VTOL flight-controller and GPS/CAN interface characterization | Board inspection, interface documentation | in progress |
 | F-001 | Flight test plan for a 60 kg twin-boom quadplane VTOL | PX4, test cards, risk matrix | planned (Feb 2027) |
 
 ## Log analysis tools
@@ -60,6 +61,7 @@ templates/      the blank template used for every repair case
 ```
 
 ## Confidentiality
+
 Repair cases are written from my own work with identifying details removed: no client names,
 locations, serial numbers, aircraft model names or restricted documents. They describe method
 and engineering reasoning only.
