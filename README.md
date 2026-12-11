@@ -68,7 +68,7 @@ and engineering reasoning only.
 
 
 
-## Case studies
+## Published interactive case report
 
 | Case | Summary | Report |
 |---|---|---|
